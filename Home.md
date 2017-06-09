@@ -24,3 +24,19 @@ SmshostingVerify.startWithKeyAndSecret( key:"AUTH_KEY", secret:"AUTH_SECRET" )
 
 ```
 You can obtain your AUTH_KEY and AUTH_SECRET by logging into your [smshosting.it](https://www.smshosting.it) account.
+### Send Pin
+```Swift
+SmshostingVerify.sendPinWithPhoneNumberAndText(phoneNumber: completeNumber, text:"SMSHosting code ${verify_code}", sandbox:false, completion: {
+            (result: [String:Any]) in
+            DispatchQueue.main.async {
+                if(result["errorCode"] == nil){
+                    //Request Done
+                    //Pin sent, do what you want...
+                }
+                else{
+                    //Request Error
+                    //Pin NOT sent, handle error...
+                }
+            }
+        })
+```
