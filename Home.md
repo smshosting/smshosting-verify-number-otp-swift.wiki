@@ -9,12 +9,18 @@ How to verify a phone number:
 2. The user inserts pin into application
 3. SmshostingVerify check that the PIN entered by user is the one you sent
 
-## Installation
+## INSTALLATION
 ### CocoaPods
 Available soon
 ### Copy File
 Copy **SmshostingVerify.swift** file into your project
 
-## Usage
+## USAGE
 ### Initialization
-`SmshostingVerify.startWithKeyAndSecret( key:"YOUR_SMSH_KEY", secret:"YOUR_SMSH_SECRET" )`
+In your **AppDelegate.swift**
+```Swift
+
+SmshostingVerify.startWithKeyAndSecret( key:"AUTH_KEY", secret:"AUTH_SECRET" )
+
+```
+You can obtain your AUTH_KEY and AUTH_SECRET by logging into your [smshosting.it](https://www.smshosting.it) account.
