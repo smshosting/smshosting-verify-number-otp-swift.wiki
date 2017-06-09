@@ -14,6 +14,7 @@ How to verify a phone number:
 Available soon
 ### Copy File
 Copy **SmshostingVerify.swift** file into your project
+
 ## Usage
 
 
