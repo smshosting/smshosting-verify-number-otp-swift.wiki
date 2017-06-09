@@ -32,6 +32,9 @@ SmshostingVerify.sendPinWithPhoneNumberAndText(phoneNumber: completeNumber, text
                 if(result["errorCode"] == nil){
                     //Request Done
                     //Pin sent, do what you want...
+
+                    //save verifyId
+                    self.verifyId = result["verify_id"] as! String
                 }
                 else{
                     //Request Error
@@ -40,6 +43,7 @@ SmshostingVerify.sendPinWithPhoneNumberAndText(phoneNumber: completeNumber, text
             }
         })
 ```
+
 ### Verify Pin
 ```Swift
 SmshostingVerify.verifyWithIdAndCode(verifyId: verifyId, verifyCode: pinTextField.text!, completion: {
