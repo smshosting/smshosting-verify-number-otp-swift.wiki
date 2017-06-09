@@ -17,4 +17,4 @@ Copy **SmshostingVerify.swift** file into your project
 
 ## Usage
 ### Initialization
-`SmshostingVerify.startWithKeyAndSecret(key:"YOUR_SMSH_KEY", secret:"YOUR_SMSH_SECRET")`
+`SmshostingVerify.startWithKeyAndSecret( key:"YOUR_SMSH_KEY", secret:"YOUR_SMSH_SECRET" )`
