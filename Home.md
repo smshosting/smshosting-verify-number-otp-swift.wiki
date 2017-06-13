@@ -11,10 +11,11 @@ How to verify a phone number:
 
 ## INSTALLATION
 ### CocoaPods
+In your Podfile:
 ```
 pod 'SmshostingVerifyNumberOTP', '~> 1.03'
 ```
-Import
+Import Framework:
 ```Swift
 import SmshostingVerifyNumberOTP
 ```
